@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ambreen Arif's interactive Machine Learning Lab for MATH 461 at BZU.">
+  <title>Ambreen's Machine Learning Lab | MATH 461</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <nav class="navbar container">
+    <a href="#home" class="logo">A<span>.</span>ML LAB</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#learning">Learning</a>
+      <a href="#algorithms">Algorithms</a>
+      <a href="#lab">Interactive Lab</a>
+      <a href="#quiz">Quiz</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-glow"></div>
+  <div class="container hero-content">
+    <div class="hero-text">
+      <span class="eyebrow">MATH 461 · FUNDAMENTALS OF MACHINE LEARNING</span>
+      <h1>Explore the World of <span>Machine Learning.</span></h1>
+      <p>
+        Welcome to my interactive Machine Learning Lab.
+        Discover algorithms, mathematical foundations,
+        practical simulations and intelligent systems
+        through an engaging learning experience.
+      </p>
+      <div class="hero-buttons">
+        <a href="#learning" class="btn btn-primary">Explore Learning Lab ↗</a>
+        <a href="#about" class="btn btn-outline">About My Project</a>
+      </div>
+      <div class="student-info">
+        <div class="avatar">AA</div>
+        <div>
+          <strong>Ambreen Arif</strong>
+          <small>7th Semester Mathematics · BZU</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="visual-card">
+        <div class="visual-top">
+          <span>ML ANALYTICS</span>
+          <span class="live-dot">● LIVE DEMO</span>
+        </div>
+        <div class="chart-heading">Learning Intelligence</div>
+        <div class="chart-subtitle">Understanding patterns through data</div>
+        <div class="graph">
+          <div class="graph-lines"></div>
+          <svg viewBox="0 0 400 220" role="img" aria-label="Illustrative machine learning trend chart">
+            <defs>
+              <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#8b5cf6" stop-opacity=".45"/>
+                <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M10 190 C65 170 75 140 120 150 S185 95 225 115 S300 45 390 20 L390 210 L10 210 Z" fill="url(#area)"/>
+            <path d="M10 190 C65 170 75 140 120 150 S185 95 225 115 S300 45 390 20" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="225" cy="115" r="6" fill="#fff"/>
+            <circle cx="390" cy="20" r="6" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="visual-stats">
+          <div><strong>01</strong><small>Learn</small></div>
+          <div><strong>02</strong><small>Experiment</small></div>
+          <div><strong>03</strong><small>Discover</small></div>
+        </div>
+      </div>
+      <div class="floating-tag">✦ Mathematics + AI</div>
+    </div>
+  </div>
+</section>
+
+<section class="stats container">
+  <div><strong>03</strong><span>Learning Paradigms</span></div>
+  <div><strong>06+</strong><span>ML Algorithms</span></div>
+  <div><strong>04</strong><span>Interactive Activities</span></div>
+  <div><strong>01</strong><span>Learning Lab</span></div>
+</section>
+
+<section class="section container" id="about">
+  <div class="section-heading">
+    <span class="eyebrow">ABOUT THE PROJECT</span>
+    <h2>Connecting Mathematics with <span>Artificial Intelligence</span></h2>
+    <p>Learning how machines identify patterns, analyze information and make predictions.</p>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-card main-about">
+      <span class="card-icon">✦</span>
+      <h3>Project Overview</h3>
+      <p>
+        This website is an educational project developed as part of
+        MATH 461 – Fundamentals of Machine Learning. It introduces
+        essential Machine Learning concepts through theoretical
+        explanations, mathematical foundations, algorithm descriptions
+        and browser-based interactive demonstrations.
+      </p>
+      <p>
+        The objective is to connect mathematical reasoning with
+        computational intelligence and understand how data-driven
+        models learn patterns and generate predictions.
+      </p>
+    </div>
+
+    <div class="about-card student-card">
+      <span class="card-icon">🎓</span>
+      <h3>Student Profile</h3>
+      <p><strong>Name:</strong> Ambreen Arif</p>
+      <p><strong>University:</strong> Bahauddin Zakariya University</p>
+      <p><strong>Department:</strong> Mathematics</p>
+      <p><strong>Semester:</strong> 7th Semester</p>
+      <p><strong>Course:</strong> MATH 461</p>
+      <p><strong>Project:</strong> Interactive ML Lab</p>
+    </div>
+  </div>
+</section>
+
+<section class="section learning-section" id="learning">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">LEARNING FOUNDATIONS</span>
+      <h2>Understanding <span>Machine Learning</span></h2>
+      <p>Explore the three major approaches to machine learning.</p>
+    </div>
+
+    <div class="learning-grid">
+      <article class="learning-card">
+        <div class="card-icon">📘</div>
+        <span class="number">01</span>
+        <h3>Supervised Learning</h3>
+        <p>Models learn from labeled training data, where inputs are paired with known outputs.</p>
+        <div class="example"><strong>Examples:</strong> Linear Regression, Decision Trees, KNN.</div>
+        <span class="tag">Labeled Data</span>
+      </article>
+
+      <article class="learning-card">
+        <div class="card-icon">🔍</div>
+        <span class="number">02</span>
+        <h3>Unsupervised Learning</h3>
+        <p>Models discover hidden patterns, structures and relationships in unlabeled data.</p>
+        <div class="example"><strong>Examples:</strong> K-Means, Hierarchical Clustering.</div>
+        <span class="tag">Unlabeled Data</span>
+      </article>
+
+      <article class="learning-card">
+        <div class="card-icon">🤖</div>
+        <span class="number">03</span>
+        <h3>Reinforcement Learning</h3>
+        <p>An agent learns by interacting with an environment and receiving rewards or penalties.</p>
+        <div class="example"><strong>Examples:</strong> Q-Learning, Game-playing agents.</div>
+        <span class="tag">Reward-Based Learning</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section container" id="algorithms">
+  <div class="section-heading">
+    <span class="eyebrow">CORE CONCEPTS</span>
+    <h2>Explore ML <span>Algorithms</span></h2>
+    <p>Understand important algorithms and the mathematical ideas behind them.</p>
+  </div>
+
+  <div class="algorithm-grid">
+    <article class="algorithm-card">
+      <span class="algorithm-number">01 / REGRESSION</span>
+      <h3>Linear Regression</h3>
+      <p>Predicts a continuous numerical output using a linear relationship between variables.</p>
+      <div class="formula">y = mx + c</div>
+      <small>Application: Predicting house prices.</small>
+    </article>
+
+    <article class="algorithm-card">
+      <span class="algorithm-number">02 / CLASSIFICATION</span>
+      <h3>Logistic Regression</h3>
+      <p>Estimates the probability of a class using the logistic or sigmoid function.</p>
+      <div class="formula">σ(z) = 1 / (1 + e⁻ᶻ)</div>
+      <small>Application: Spam detection.</small>
+    </article>
+
+    <article class="algorithm-card">
+      <span class="algorithm-number">03 / CLASSIFICATION</span>
+      <h3>K-Nearest Neighbors</h3>
+      <p>Classifies an observation based on the majority class among its nearest neighbors.</p>
+      <div class="formula">d = √Σ(xᵢ-yᵢ)²</div>
+      <small>Application: Pattern recognition.</small>
+    </article>
+
+    <article class="algorithm-card">
+      <span class="algorithm-number">04 / CLASSIFICATION</span>
+      <h3>Decision Trees</h3>
+      <p>Uses a tree-like structure of decisions to predict outcomes based on input features.</p>
+      <div class="formula">Information Gain</div>
+      <small>Application: Decision support systems.</small>
+    </article>
+
+    <article class="algorithm-card">
+      <span class="algorithm-number">05 / CLUSTERING</span>
+      <h3>K-Means Clustering</h3>
+      <p>Groups observations into K clusters according to their similarity and distance.</p>
+      <div class="formula">J = Σ ||xᵢ - μₖ||²</div>
+      <small>Application: Customer segmentation.</small>
+    </article>
+
+    <article class="algorithm-card">
+      <span class="algorithm-number">06 / CLASSIFICATION</span>
+      <h3>Support Vector Machine</h3>
+      <p>Finds a decision boundary that maximizes the margin between different classes.</p>
+      <div class="formula">w · x + b = 0</div>
+      <small>Application: Image classification.</small>
+    </article>
+  </div>
+</section>
+
+<section class="section lab-section" id="lab">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">HANDS-ON EXPERIMENTS</span>
+      <h2>Interactive <span>Machine Learning Lab</span></h2>
+      <p>Experiment with model parameters and see how mathematical models behave.</p>
+    </div>
+
+    <div class="lab-grid">
+      <div class="experiment-card">
+        <div class="experiment-header">
+          <span class="experiment-icon">📈</span>
+          <span class="tag">REGRESSION</span>
+        </div>
+        <h3>Linear Regression Simulator</h3>
+        <p>Adjust the slope and intercept to observe how a prediction line changes.</p>
+
+        <label for="slope">Slope (m): <strong id="slopeValue">2</strong></label>
+        <input type="range" id="slope" min="-5" max="5" step="0.5" value="2">
+
+        <label for="intercept">Intercept (c): <strong id="interceptValue">1</strong></label>
+        <input type="range" id="intercept" min="-5" max="5" step="0.5" value="1">
+
+        <div class="equation-display" id="equation">y = 2x + 1</div>
+        <canvas id="regressionChart" width="600" height="300" aria-label="Interactive regression chart"></canvas>
+        <p class="result-text" id="prediction">Prediction for x = 5: 11</p>
+      </div>
+
+      <div class="experiment-card">
+        <div class="experiment-header">
+          <span class="experiment-icon">🎯</span>
+          <span class="tag">CLASSIFICATION</span>
+        </div>
+        <h3>KNN Classification Demo</h3>
+        <p>Enter a study-hours value and explore a simplified nearest-neighbor classification example.</p>
+
+        <label for="studyHours">Study hours per day</label>
+        <input type="number" id="studyHours" min="0" max="12" step="0.5" value="4">
+
+        <button class="btn btn-primary full-btn" id="classifyBtn">Classify Student</button>
+        <div class="classification-result" id="classificationResult" aria-live="polite">
+          <span>YOUR RESULT WILL APPEAR HERE</span>
+        </div>
+        <p class="small-note">Illustrative dataset: this is a simplified teaching demonstration, not a trained predictive model.</p>
+      </div>
+    </div>
+
+    <div class="experiment-card clustering-card">
+      <div class="experiment-header">
+        <span class="experiment-icon">🧩</span>
+        <span class="tag">UNSUPERVISED LEARNING</span>
+      </div>
+      <h3>Understanding K-Means Clustering</h3>
+      <p>K-Means divides data points into K groups based on their distances from cluster centers.</p>
+      <div class="cluster-demo">
+        <div class="cluster-group group-one"><span>●</span><span>●</span><span>●</span><span>✦</span></div>
+        <div class="cluster-group group-two"><span>●</span><span>●</span><span>●</span><span>✦</span></div>
+        <div class="cluster-group group-three"><span>●</span><span>●</span><span>●</span><span>✦</span></div>
+      </div>
+      <div class="cluster-legend">
+        <span>● Cluster 1</span><span>● Cluster 2</span><span>● Cluster 3</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section container" id="mathematics">
+  <div class="section-heading">
+    <span class="eyebrow">MATHEMATICAL FOUNDATIONS</span>
+    <h2>The Mathematics Behind <span>Machine Learning</span></h2>
+    <p>Mathematics provides the foundation for building and understanding learning algorithms.</p>
+  </div>
+  <div class="math-grid">
+    <div class="math-card"><span>∑</span><h3>Linear Algebra</h3><p>Vectors, matrices, matrix operations and eigenvalues.</p></div>
+    <div class="math-card"><span>∫</span><h3>Calculus</h3><p>Derivatives, partial derivatives and gradient descent.</p></div>
+    <div class="math-card"><span>𝑃</span><h3>Probability</h3><p>Random variables, distributions and conditional probability.</p></div>
+    <div class="math-card"><span>σ²</span><h3>Statistics</h3><p>Mean, variance, standard deviation and correlation.</p></div>
+  </div>
+</section>
+
+<section class="section quiz-section" id="quiz">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">TEST YOUR KNOWLEDGE</span>
+      <h2>Machine Learning <span>Knowledge Quiz</span></h2>
+      <p>Answer the following questions to check your understanding.</p>
+    </div>
+
+    <div class="quiz-card">
+      <div class="quiz-top">
+        <span>YOUR LEARNING CHALLENGE</span>
+        <span id="quizProgress">Question 1 of 5</span>
+      </div>
+      <div class="progress-bar"><div id="progressFill"></div></div>
+      <h3 id="question">Which type of learning uses labeled data?</h3>
+      <div class="quiz-options" id="quizOptions"></div>
+      <p id="quizFeedback" aria-live="polite"></p>
+      <button class="btn btn-primary full-btn" id="nextQuestion" disabled>Next Question →</button>
+      <div id="quizScore" class="quiz-score" hidden></div>
+      <button class="btn btn-outline full-btn" id="restartQuiz" hidden>Restart Quiz</button>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+    <span class="eyebrow">LEARN · EXPLORE · EXPERIMENT</span>
+    <h2>Mathematics Meets Intelligent Technology.</h2>
+    <p>Building knowledge through concepts, equations and interactive learning.</p>
+    <a href="#home" class="btn btn-primary">Back to Top ↑</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div>
+      <a href="#home" class="logo">A<span>.</span>ML LAB</a>
+      <p>An educational Machine Learning project by Ambreen Arif.</p>
+    </div>
+    <div class="footer-right">
+      <p>MATH 461 · Fundamentals of Machine Learning</p>
+      <p>Bahauddin Zakariya University · Mathematics</p>
+      <p>© <span id="year"></span> Ambreen Arif. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
